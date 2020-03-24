@@ -9,3 +9,8 @@ L'évolution de l’epidémie de Corona-virus est inquiétante. L’exemple du g
 
 # Ambition : 
 Développer et diffuser une solution technique d’assistance respiratoire non replicable dans des ateliers privés/publics. Notre objectif est de réaliser au moins un prototype fonctionnel d’ici la fin de la semaine du 23 mars.
+
+
+# Pistes suivies
+![schema de circulation](/images/cjlloljjpboomneh.png)
+
